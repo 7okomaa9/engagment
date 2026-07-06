@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#f8f5ef,#efe2cf);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:40px;
+}
+
+.hero{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    width:900px;
+    max-width:95%;
+    background:rgba(255,255,255,.75);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:60px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+}
+
+h4{
+    letter-spacing:8px;
+    color:#b58a43;
+    margin-bottom:20px;
+}
+
+h1{
+    font-family:'Great Vibes',cursive;
+    font-size:75px;
+    color:#6c4c2d;
+    font-weight:400;
+}
+
+.and{
+    font-size:45px;
+    color:#b58a43;
+    margin:10px 0;
+}
+
+.card p{
+    margin:30px auto;
+    max-width:600px;
+    color:#555;
+    line-height:32px;
+    font-size:18px;
+}
+
+.countdown{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    margin:50px 0;
+}
+
+.countdown div{
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.countdown span{
+    display:block;
+    font-size:42px;
+    color:#6c4c2d;
+    font-weight:bold;
+}
+
+.countdown small{
+    color:#888;
+    letter-spacing:2px;
+}
+
+.info{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:40px;
+}
+
+.box{
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.box h3{
+    color:#b58a43;
+    margin-bottom:12px;
+}
+
+.box p{
+    margin:0;
+}
+
+.buttons{
+    margin-top:50px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.buttons a{
+    text-decoration:none;
+    background:#6c4c2d;
+    color:#fff;
+    padding:15px 35px;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.buttons a:hover{
+    background:#8c6540;
+    transform:translateY(-4px);
+}
+
+@media(max-width:768px){
+
+.countdown{
+grid-template-columns:repeat(2,1fr);
+}
+
+.info{
+grid-template-columns:1fr;
+}
+
+.buttons{
+flex-direction:column;
+}
+
+.buttons a{
+width:100%;
+}
+
+h1{
+font-size:55px;
+}
+
+.card{
+padding:35px;
+}
+
+}

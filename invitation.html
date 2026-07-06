@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Invitation</title>
+
+<link rel="stylesheet" href="cssinvitation.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<section class="invitation">
+
+<div class="envelope">
+
+<div class="letter">
+
+<h1>Ashraf</h1>
+
+<div class="and">&</div>
+
+<h1>Zainab</h1>
+
+<p>
+مستنيينكم عشان تشاركونا أحلى يوم في بداية حكايتنا
+</p>
+
+<button id="continue">
+
+Continue
+
+</button>
+
+</div>
+
+<div class="cover"></div>
+
+<div class="seal">
+
+A
+<span>&</span>
+Z
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+const seal=document.querySelector(".seal");
+
+const cover=document.querySelector(".cover");
+
+const letter=document.querySelector(".letter");
+
+seal.onclick = () => {
+
+    seal.style.opacity = "0";
+
+    cover.style.transform = "rotateX(180deg)";
+
+    cover.style.pointerEvents = "none";
+
+    letter.style.top = "-100px";
+
+    setTimeout(() => {
+
+        document.getElementById("continue").style.opacity = "1";
+
+    },900);
+
+}
+
+document.getElementById("continue").addEventListener("click", function () {
+    window.location.href = "./details.html";
+});
+
+
+
+</script>
+
+</body>
+
+</html>

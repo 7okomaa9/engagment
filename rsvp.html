@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RSVP</title>
+
+<link rel="stylesheet" href="rsvp.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<section class="container">
+
+<div class="card">
+
+<h1>RSVP</h1>
+
+<p>
+Please confirm your attendance
+</p>
+
+<form id="rsvpForm">
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+type="number"
+placeholder="Number of Guests"
+required>
+
+<select required>
+
+<option value="">
+Will You Attend?
+</option>
+
+<option>
+Yes
+</option>
+
+<option>
+No
+</option>
+
+</select>
+
+<textarea
+placeholder="Message"
+rows="5">
+</textarea>
+
+<button type="submit">
+
+Confirm
+
+</button>
+
+</form>
+
+<div class="buttons">
+
+<a href="gallery.html">
+
+Back
+
+</a>
+
+<a href="thankyou.html">
+
+Skip
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+document
+.getElementById("rsvpForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Thank You ❤️");
+
+window.location.href="thankyou.html";
+
+});
+
+</script>
+
+</body>
+
+</html>
